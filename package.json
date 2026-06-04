@@ -1,0 +1,18 @@
+{
+  "name": "spacexfunds",
+  "version": "1.0.0",
+  "description": "Track which index funds hold or will hold SpaceX",
+  "scripts": {
+    "dev": "netlify dev",
+    "fetch-funds": "node scripts/fetch-holdings.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

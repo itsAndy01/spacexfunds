@@ -1,0 +1,21 @@
+[build]
+  publish = "public"
+  command = "echo 'No build step needed'"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Runs the data refresh function every day at 6am UTC
+# This keeps your funds.json up to date automatically
+[[plugins]]
+  package = "@netlify/plugin-scheduled-functions"
+
+[context.production.environment]
+  NODE_VERSION = "18"
+
+# Redirect all requests to index.html (single page)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
